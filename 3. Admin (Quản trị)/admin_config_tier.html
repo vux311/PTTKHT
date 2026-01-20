@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Cấu hình Hạng - Admin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 font-sans">
+    <div class="flex h-screen overflow-hidden">
+        <aside class="w-64 bg-[#202124] text-white flex flex-col shrink-0">
+            <div class="h-16 flex items-center justify-center font-bold text-[#ffd400] text-xl border-b border-gray-700">
+                MWG ADMIN
+            </div>
+            <nav class="flex-1 py-4 space-y-1 overflow-y-auto">
+                <a href="admin_dashboard.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-chart-pie w-6"></i> Dashboard
+                </a>
+                
+                <div class="text-xs font-bold text-gray-500 uppercase px-6 pt-4 pb-2">Quản lý</div>
+                <a href="admin_users.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-users w-6"></i> Khách hàng
+                </a>
+                <a href="admin_orders.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-shopping-cart w-6"></i> Đơn hàng
+                </a>
+                <a href="admin_products.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-mobile-alt w-6"></i> Sản phẩm
+                </a>
+                <a href="admin_vouchers.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-ticket-alt w-6"></i> Voucher
+                </a>
+
+                <div class="text-xs font-bold text-gray-500 uppercase px-6 pt-4 pb-2">Cấu hình Loyalty</div>
+                <a href="admin_config_rate.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-percentage w-6"></i> Tỷ lệ tích điểm
+                </a>
+                <a href="admin_config_tier.html" class="flex items-center px-6 py-3 bg-[#ffd400]/10 text-[#ffd400] border-l-4 border-[#ffd400]">
+                    <i class="fas fa-crown w-6"></i> Hạng thành viên
+                </a>
+
+                <div class="text-xs font-bold text-gray-500 uppercase px-6 pt-4 pb-2">Báo cáo</div>
+                <a href="admin_report_loyalty.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-chart-line w-6"></i> Hiệu quả Loyalty
+                </a>
+                <a href="admin_report_revenue.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-coins w-6"></i> Doanh thu
+                </a>
+            </nav>
+            <div class="p-4 border-t border-gray-700 bg-black/20 text-center">
+                <a href="../5. Trang phụ/index.html" class="text-xs text-gray-500 hover:text-[#ffd400]">
+                    <i class="fas fa-arrow-left mr-1"></i> Sitemap
+                </a>
+            </div>
+        </aside>
+
+        <main class="flex-1 flex flex-col p-8 overflow-y-auto">
+            <div class="flex justify-between items-center mb-6">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-800">Cấu hình Phân hạng Thành viên</h1>
+                    <p class="text-sm text-gray-500">Thiết lập điều kiện thăng hạng và quyền lợi</p>
+                </div>
+                <button onclick="alert('Lưu cấu hình thành công!')" class="bg-[#ffd400] text-black font-bold px-6 py-2 rounded shadow hover:bg-yellow-400">
+                    <i class="fas fa-save mr-2"></i> Lưu thay đổi
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div class="bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+                    <div class="bg-gray-100 p-4 border-b font-bold text-gray-600 text-center uppercase">Thành viên Bạc (Silver)</div>
+                    <div class="p-6 space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 mb-1">Chi tiêu tối thiểu (Năm)</label>
+                            <div class="flex items-center">
+                                <input type="text" value="0" disabled class="w-full bg-gray-100 border p-2 rounded text-right font-mono">
+                                <span class="ml-2 text-sm text-gray-500">vnđ</span>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 mb-1">Hệ số tích điểm</label>
+                            <input type="text" value="x 1.0" class="w-full border p-2 rounded text-center font-bold">
+                        </div>
+                        <div class="text-xs text-gray-400 italic text-center">Hạng mặc định khi đăng ký</div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg border border-yellow-300 overflow-hidden ring-2 ring-yellow-400/20">
+                    <div class="bg-yellow-50 p-4 border-b border-yellow-100 font-bold text-yellow-700 text-center uppercase"><i class="fas fa-crown mr-1"></i> Thành viên Vàng (Gold)</div>
+                    <div class="p-6 space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 mb-1">Chi tiêu tối thiểu (Năm)</label>
+                            <div class="flex items-center">
+                                <input type="text" value="10.000.000" class="w-full border border-yellow-300 p-2 rounded text-right font-bold text-yellow-700">
+                                <span class="ml-2 text-sm text-gray-500">vnđ</span>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 mb-1">Hệ số tích điểm (Ưu đãi)</label>
+                            <input type="text" value="x 1.2" class="w-full border border-yellow-300 bg-yellow-50 p-2 rounded text-center font-bold text-yellow-700">
+                        </div>
+                         <div class="flex items-center gap-2">
+                            <input type="checkbox" checked class="text-yellow-500 rounded"> 
+                            <span class="text-sm">Quà sinh nhật</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-sm border border-blue-200 overflow-hidden">
+                    <div class="bg-blue-50 p-4 border-b border-blue-100 font-bold text-blue-700 text-center uppercase"><i class="fas fa-gem mr-1"></i> Kim Cương (Diamond)</div>
+                    <div class="p-6 space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 mb-1">Chi tiêu tối thiểu (Năm)</label>
+                            <div class="flex items-center">
+                                <input type="text" value="50.000.000" class="w-full border border-blue-200 p-2 rounded text-right font-bold text-blue-700">
+                                <span class="ml-2 text-sm text-gray-500">vnđ</span>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 mb-1">Hệ số tích điểm (Ưu đãi)</label>
+                            <input type="text" value="x 1.5" class="w-full border border-blue-200 bg-blue-50 p-2 rounded text-center font-bold text-blue-700">
+                        </div>
+                         <div class="flex items-center gap-2">
+                            <input type="checkbox" checked class="text-blue-500 rounded"> 
+                            <span class="text-sm">Ưu tiên phục vụ VIP</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thanh toán - POS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .toggle-checkbox:checked { right: 0; border-color: #ffd400; }
+        .toggle-checkbox:checked + .toggle-label { background-color: #ffd400; }
+    </style>
+</head>
+<body class="bg-[#1e1e1e] text-gray-200 h-screen flex font-sans">
+    
+    <div class="w-1/2 p-8 border-r border-gray-700 flex flex-col justify-center">
+        <h2 class="text-2xl font-bold mb-6 text-gray-400">Tổng thanh toán</h2>
+        <div class="text-5xl font-bold text-[#ffd400] mb-2">14.980.000₫</div>
+        <div class="text-sm text-gray-500 line-through mb-8">Giá gốc: 32.980.000₫</div>
+
+        <div class="bg-[#2c2c2c] p-6 rounded-lg border border-yellow-600/30 mb-6">
+            <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                    <div class="bg-yellow-600 p-2 rounded text-black"><i class="fas fa-crown text-xl"></i></div>
+                    <div>
+                        <div class="font-bold text-white">Khách: Phạm Nguyễn (Gold)</div>
+                        <div class="text-xs text-gray-400">Ví điểm: 18,000 điểm</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex items-center justify-between bg-black/30 p-4 rounded border border-gray-600">
+                <div class="flex flex-col">
+                    <span class="font-bold text-sm">Sử dụng điểm tích lũy?</span>
+                    <span class="text-xs text-gray-400">Quy đổi: 18,000 điểm = 18.000.000₫</span>
+                </div>
+                <div class="relative inline-block w-12 align-middle select-none">
+                    <input type="checkbox" name="toggle" id="toggle" checked class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer transition-all duration-300"/>
+                    <label for="toggle" class="toggle-label block overflow-hidden h-6 rounded-full bg-gray-600 cursor-pointer"></label>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+            <button class="bg-[#2c2c2c] hover:bg-[#333] py-4 rounded font-bold border border-gray-600"><i class="fas fa-qrcode mr-2"></i> QR Code</button>
+            <button class="bg-[#2c2c2c] hover:bg-[#333] py-4 rounded font-bold border border-gray-600"><i class="far fa-credit-card mr-2"></i> Quẹt thẻ</button>
+            <button class="bg-[#ffd400] text-black col-span-2 py-4 rounded font-bold text-xl uppercase hover:bg-yellow-500 shadow-lg shadow-yellow-500/20" onclick="window.location.href='pos_invoice.html'">
+                <i class="fas fa-check mr-2"></i> Xác nhận Tiền mặt
+            </button>
+        </div>
+    </div>
+
+    <div class="w-1/2 p-8 bg-[#111]">
+        <div class="flex justify-between items-center mb-6">
+            <h3 class="font-bold text-lg">Chi tiết hóa đơn</h3>
+            <span class="text-xs text-gray-500">#HD-09988</span>
+        </div>
+        
+        <div class="space-y-4 mb-6">
+            <div class="flex justify-between text-sm">
+                <span>iPhone 15 Pro Max 256GB</span>
+                <span class="font-mono">31.990.000</span>
+            </div>
+            <div class="flex justify-between text-sm">
+                <span>Ốp lưng MagSafe Clear</span>
+                <span class="font-mono">990.000</span>
+            </div>
+        </div>
+
+        <div class="border-t border-gray-800 pt-4 space-y-2">
+            <div class="flex justify-between text-sm text-gray-400">
+                <span>Tổng tiền hàng</span>
+                <span>32.980.000</span>
+            </div>
+            <div class="flex justify-between text-sm text-red-500 font-bold">
+                <span><i class="fas fa-minus-circle"></i> Trừ điểm Loyalty</span>
+                <span>- 18.000.000</span>
+            </div>
+            <div class="flex justify-between text-xl font-bold pt-4 text-[#ffd400]">
+                <span>Khách cần trả</span>
+                <span>14.980.000</span>
+            </div>
+        </div>
+        
+        <div class="mt-8 p-4 bg-green-900/20 border border-green-800 rounded text-center text-sm text-green-400">
+            <i class="fas fa-coins mr-1"></i> Đơn hàng này sẽ tích thêm <b>+70 điểm</b>
+        </div>
+    </div>
+</body>
+</html>

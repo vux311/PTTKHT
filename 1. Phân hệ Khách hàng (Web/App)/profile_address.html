@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Sổ địa chỉ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>.tgdd-header { background-color: #ffd400; }</style>
+</head>
+<body class="bg-gray-100 font-sans">
+    <header class="tgdd-header h-[60px] flex items-center justify-center shadow-md"><span class="font-bold">Sổ địa chỉ</span></header>
+    <div class="container mx-auto max-w-4xl mt-6 p-4">
+        <div class="bg-white p-6 rounded shadow-sm">
+            <h1 class="font-bold mb-4">Địa chỉ của tôi</h1>
+            <div class="border p-4 rounded mb-4 relative">
+                <span class="bg-red-500 text-white text-[10px] px-2 py-0.5 rounded absolute top-2 right-2">Mặc định</span>
+                <div class="font-bold">Nguyễn Văn An <span class="font-normal text-gray-500">| 0988xxxxxx</span></div>
+                <div class="text-sm text-gray-600 mt-1">128 Trần Quang Khải, P. Tân Định, Quận 1, TP. Hồ Chí Minh</div>
+                <div class="mt-2 flex gap-4 text-sm text-blue-600 cursor-pointer">
+                    <span>Sửa</span>
+                    <span class="text-red-600">Xóa</span>
+                </div>
+            </div>
+            <button class="border border-dashed w-full py-3 text-gray-500 hover:bg-gray-50">+ Thêm địa chỉ mới</button>
+        </div>
+    </div>
+</body>
+</html>

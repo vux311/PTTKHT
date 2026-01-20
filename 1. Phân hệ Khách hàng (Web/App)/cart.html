@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Giỏ hàng - TGDĐ (Web)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+    <header class="bg-[#ffd400]">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center gap-6">
+            <div class="flex items-center gap-3"><div class="font-bold">MWG</div><div class="font-semibold">Thegioididong</div></div>
+            <div class="flex-1">
+                <div class="max-w-2xl mx-auto"><input placeholder="Tìm sản phẩm..." class="w-full rounded-full px-4 py-2 border"/></div>
+            </div>
+            <nav class="flex items-center gap-6"><a href="profile_dashboard.html">Nguyễn Văn An</a><a href="cart.html">Giỏ hàng</a></nav>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+        <h1 class="text-2xl font-bold mb-6">Giỏ hàng của bạn</h1>
+
+        <div class="bg-white rounded-xl shadow overflow-hidden">
+            <table class="w-full table-auto text-sm">
+                <thead class="bg-gray-100 text-left text-gray-600 uppercase text-xs">
+                    <tr>
+                        <th class="p-4 w-2/12">Sản phẩm</th>
+                        <th class="p-4">Thông tin</th>
+                        <th class="p-4 w-40 text-center">Số lượng</th>
+                        <th class="p-4 w-40 text-right">Đơn giá</th>
+                        <th class="p-4 w-40 text-right">Thành tiền</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y">
+                    <tr class="align-top">
+                        <td class="p-4">
+                            <img src="https://cdn.tgdd.vn/Products/Images/42/305658/iphone-15-pro-max-blue-thumbnew-600x600.jpg" class="w-24 h-24 object-contain" alt="iPhone">
+                        </td>
+                        <td class="p-4">
+                            <div class="font-bold">iPhone 15 Pro Max 256GB</div>
+                            <div class="text-xs text-gray-500">Màu: Titan Xanh • Mã: IP15-PM-256G</div>
+                        </td>
+                        <td class="p-4 text-center">
+                            <div class="inline-flex items-center border rounded">
+                                <button class="px-3 py-1 text-gray-600">-</button>
+                                <div class="px-3 font-bold">1</div>
+                                <button class="px-3 py-1 text-gray-600">+</button>
+                            </div>
+                        </td>
+                        <td class="p-4 text-right font-bold">31.990.000₫</td>
+                        <td class="p-4 text-right font-bold">31.990.000₫</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="mt-6 flex justify-end gap-6 items-center">
+            <div class="text-right">
+                <div class="text-sm text-gray-500">Tạm tính</div>
+                <div class="text-2xl font-bold">31.990.000₫</div>
+            </div>
+            <a href="checkout_info.html" class="bg-black text-[#ffd400] font-bold px-6 py-3 rounded">Tiến hành đặt hàng</a>
+        </div>
+    </main>
+</body>
+</html>

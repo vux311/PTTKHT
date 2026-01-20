@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Đăng ký - TGDĐ (Web)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style> :root{--tgdd-yellow:#ffd400} </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+    <header class="bg-[var(--tgdd-yellow)]">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center gap-6">
+            <a href="home.html" class="flex items-center gap-3">
+                <div class="font-bold text-black text-xl">MWG</div>
+                <div class="text-black/80 font-semibold">Thegioididong</div>
+            </a>
+            <div class="flex-1">
+                <div class="max-w-xl mx-auto">
+                    <input placeholder="Bạn tìm gì..." class="w-full rounded-full px-4 py-2 outline-none border border-black/10" />
+                </div>
+            </div>
+            <nav class="flex items-center gap-6">
+                <a href="cart.html" class="text-black/90 flex items-center gap-2"><i class="fas fa-shopping-cart"></i> Giỏ hàng</a>
+                <a href="login.html" class="text-black/90 flex items-center gap-2 font-bold hover:underline">
+                    <i class="fas fa-sign-in-alt"></i> Đăng nhập
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-16">
+        <div class="bg-white rounded-xl shadow p-10 mx-auto max-w-2xl">
+            <h1 class="text-2xl font-bold mb-4">Tạo tài khoản mới</h1>
+            <p class="text-sm text-gray-500 mb-6">Tạo tài khoản để tích điểm và nhận ưu đãi</p>
+            <form class="grid grid-cols-2 gap-4">
+                <div class="col-span-2 md:col-span-2">
+                    <label class="block text-sm text-gray-600 mb-1">Họ và tên</label>
+                    <input class="w-full border rounded px-3 py-2" placeholder="Nguyễn Văn A" />
+                </div>
+                <div>
+                    <label class="block text-sm text-gray-600 mb-1">Số điện thoại</label>
+                    <input class="w-full border rounded px-3 py-2" placeholder="09xx..." />
+                </div>
+                <div>
+                    <label class="block text-sm text-gray-600 mb-1">Email (tuỳ chọn)</label>
+                    <input class="w-full border rounded px-3 py-2" placeholder="email@domain.com" />
+                </div>
+                <div>
+                    <label class="block text-sm text-gray-600 mb-1">Mật khẩu</label>
+                    <input type="password" class="w-full border rounded px-3 py-2" />
+                </div>
+                <div>
+                    <label class="block text-sm text-gray-600 mb-1">Xác nhận mật khẩu</label>
+                    <input type="password" class="w-full border rounded px-3 py-2" />
+                </div>
+                <div class="col-span-2">
+                    <button type="button" onclick="alert('Đăng ký xong. Vui lòng đăng nhập')" class="w-full bg-black text-[var(--tgdd-yellow)] font-bold py-3 rounded hover:bg-gray-800 transition">ĐĂNG KÝ</button>
+                </div>
+                <div class="col-span-2 text-sm text-center text-gray-500">Đã có tài khoản? <a href="login.html" class="text-blue-600 hover:underline">Đăng nhập</a></div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>

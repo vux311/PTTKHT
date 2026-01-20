@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Thông tin giao hàng - TGDĐ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+    <header class="bg-[#ffd400]">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center gap-6">
+            <div class="flex items-center gap-3"><div class="font-bold">MWG</div><div class="font-semibold">Thegioididong</div></div>
+            <div class="flex-1"><div class="max-w-2xl mx-auto"><input placeholder="Tìm sản phẩm..." class="w-full rounded-full px-4 py-2 border"/></div></div>
+            <nav class="flex items-center gap-6"><a href="cart.html">Giỏ hàng</a><a href="profile_dashboard.html">Nguyễn Văn An</a></nav>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+        <div class="grid grid-cols-3 gap-6">
+            <section class="col-span-2 bg-white rounded-xl shadow p-6">
+                <h2 class="text-xl font-bold mb-4">Thông tin giao hàng</h2>
+                <form action="checkout_payment.html" class="grid grid-cols-2 gap-4">
+                    <div class="col-span-2">
+                        <label class="text-sm text-gray-600">Họ tên</label>
+                        <input class="w-full border rounded px-3 py-2" value="Nguyễn Văn An" />
+                    </div>
+                    <div>
+                        <label class="text-sm text-gray-600">Số điện thoại</label>
+                        <input class="w-full border rounded px-3 py-2" value="0363.123.456" />
+                    </div>
+                    <div>
+                        <label class="text-sm text-gray-600">Tỉnh/Thành phố</label>
+                        <select class="w-full border rounded px-3 py-2"><option>Hồ Chí Minh</option><option>Hà Nội</option></select>
+                    </div>
+                    <div class="col-span-2">
+                        <label class="text-sm text-gray-600">Địa chỉ chi tiết</label>
+                        <input class="w-full border rounded px-3 py-2" value="128 Trần Quang Khải, P. Tân Định, Q.1" />
+                    </div>
+                    <div class="col-span-2">
+                        <label class="text-sm text-gray-600">Ghi chú</label>
+                        <textarea class="w-full border rounded px-3 py-2" rows="3"></textarea>
+                    </div>
+                    <div class="col-span-2">
+                        <button class="w-full bg-black text-[#ffd400] py-3 rounded font-bold">Tiếp tục đến thanh toán</button>
+                    </div>
+                </form>
+            </section>
+
+            <aside class="col-span-1 bg-white rounded-xl shadow p-6">
+                <h3 class="font-bold mb-4">Tóm tắt đơn hàng</h3>
+                <div class="text-sm flex justify-between"><span>Tạm tính</span><span class="font-bold">31.990.000₫</span></div>
+                <div class="text-sm flex justify-between"><span>Giảm giá</span><span>0₫</span></div>
+                <div class="border-t mt-4 pt-4 flex justify-between items-center"><span class="font-bold">Tổng</span><span class="text-xl font-black text-red-600">31.990.000₫</span></div>
+            </aside>
+        </div>
+    </main>
+</body>
+</html>

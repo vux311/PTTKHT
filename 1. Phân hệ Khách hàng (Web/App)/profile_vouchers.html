@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Kho Voucher - TGDĐ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+    <header class="bg-[#ffd400]">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center gap-6">
+            <div class="flex items-center gap-3"><div class="font-bold">MWG</div><div class="font-semibold">Thegioididong</div></div>
+            <div class="flex-1"><div class="max-w-2xl mx-auto"><input placeholder="Tìm sản phẩm..." class="w-full rounded-full px-4 py-2 border"/></div></div>
+            <nav class="flex items-center gap-6"><a href="cart.html">Giỏ hàng</a><a href="profile_dashboard.html">Nguyễn Văn An</a></nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-4 gap-6">
+        <aside class="col-span-1 bg-white rounded-xl shadow p-6">
+            <div class="flex flex-col items-center text-center mb-6">
+                <img src="../Image/avatar.png" class="w-20 h-20 rounded-full mb-3" alt="avatar">
+                <div class="font-bold">Nguyễn Văn An</div>
+                <div class="text-sm text-yellow-600 font-bold">Gold Member</div>
+                <div class="text-sm text-gray-500 mt-2">25,000 điểm</div>
+            </div>
+            <nav class="space-y-2 text-sm">
+                <a href="profile_dashboard.html" class="block p-3 rounded hover:bg-gray-50">Tổng quan</a>
+                <a href="profile_history.html" class="block p-3 rounded hover:bg-gray-50">Lịch sử đơn hàng</a>
+                <a href="profile_wallet.html" class="block p-3 rounded hover:bg-gray-50">Ví điểm</a>
+                <a href="profile_vouchers.html" class="block p-3 rounded bg-yellow-50 font-bold">Kho Voucher</a>
+                <a href="profile_address.html" class="block p-3 rounded hover:bg-gray-50">Địa chỉ</a>
+            </nav>
+        </aside>
+
+        <section class="col-span-3">
+            <h1 class="text-2xl font-bold mb-6">Kho Voucher</h1>
+            <div class="grid grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl shadow p-4 border">
+                    <div class="text-xs text-gray-500">Giảm trực tiếp</div>
+                    <div class="text-2xl font-black mt-2">100K</div>
+                    <div class="text-sm text-gray-600 mt-2">Giảm 100K cho phụ kiện</div>
+                    <div class="mt-4 flex justify-between items-center">
+                        <div class="text-yellow-600 font-bold">500 điểm</div>
+                        <button class="bg-black text-[#ffd400] px-3 py-1 rounded">Đổi</button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow p-4 border">
+                    <div class="text-xs text-gray-500">Voucher</div>
+                    <div class="text-2xl font-black mt-2">50K</div>
+                    <div class="text-sm text-gray-600 mt-2">Highlands Coffee</div>
+                    <div class="mt-4 flex justify-between items-center">
+                        <div class="text-yellow-600 font-bold">250 điểm</div>
+                        <button class="bg-black text-[#ffd400] px-3 py-1 rounded">Đổi</button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow p-4 border">
+                    <div class="text-xs text-gray-500">Ưu đãi</div>
+                    <div class="text-2xl font-black mt-2">Voucher 30%</div>
+                    <div class="text-sm text-gray-600 mt-2">Cho phụ kiện chọn lọc</div>
+                    <div class="mt-4 flex justify-between items-center">
+                        <div class="text-yellow-600 font-bold">1,200 điểm</div>
+                        <button class="bg-black text-[#ffd400] px-3 py-1 rounded">Đổi</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

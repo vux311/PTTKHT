@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý Sản phẩm - Admin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 font-sans text-sm">
+    <div class="flex h-screen overflow-hidden">
+        <!-- Sidebar -->
+        <aside class="w-64 bg-[#202124] text-white flex flex-col shrink-0">
+            <div class="h-16 flex items-center justify-center font-bold text-[#ffd400] text-xl border-b border-gray-700">MWG ADMIN</div>
+            <nav class="flex-1 py-4 space-y-1 overflow-y-auto">
+                <a href="admin_dashboard.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5"><i class="fas fa-chart-pie w-6"></i> Dashboard</a>
+                <div class="text-xs font-bold text-gray-500 uppercase px-6 pt-4 pb-2">Quản lý</div>
+                <a href="admin_users.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5"><i class="fas fa-users w-6"></i> Khách hàng</a>
+                <a href="admin_orders.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5"><i class="fas fa-shopping-cart w-6"></i> Đơn hàng</a>
+                <a href="admin_products.html" class="flex items-center px-6 py-3 bg-[#ffd400]/10 text-[#ffd400] border-l-4 border-[#ffd400]"><i class="fas fa-mobile-alt w-6"></i> Sản phẩm</a>
+                <a href="admin_vouchers.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5"><i class="fas fa-ticket-alt w-6"></i> Voucher</a>
+                <div class="text-xs font-bold text-gray-500 uppercase px-6 pt-4 pb-2">Cấu hình Loyalty</div>
+                <a href="admin_config_rate.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5"><i class="fas fa-percentage w-6"></i> Tỷ lệ tích điểm</a>
+                <a href="admin_config_tier.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5"><i class="fas fa-crown w-6"></i> Hạng thành viên</a>
+                <div class="text-xs font-bold text-gray-500 uppercase px-6 pt-4 pb-2">Báo cáo</div>
+                <a href="admin_report_loyalty.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5"><i class="fas fa-chart-line w-6"></i> Hiệu quả Loyalty</a>
+                <a href="admin_report_revenue.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5"><i class="fas fa-coins w-6"></i> Doanh thu</a>
+            </nav>
+            <div class="p-4 border-t border-gray-700 bg-black/20 text-center"><a href="../5. Trang phụ/index.html" class="text-xs text-gray-500 hover:text-[#ffd400]"><i class="fas fa-arrow-left mr-1"></i> Sitemap</a></div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 flex flex-col overflow-hidden">
+            <header class="h-16 bg-white border-b flex items-center justify-between px-8 shrink-0">
+                <h1 class="text-xl font-bold text-gray-800">Danh Mục Sản Phẩm</h1>
+                <a href="admin_product_add.html" class="bg-[#ffd400] text-black px-4 py-2 rounded font-bold shadow hover:bg-yellow-400"><i class="fas fa-plus mr-2"></i> Thêm sản phẩm</a>
+            </header>
+
+            <div class="flex-1 overflow-y-auto p-8">
+                <div class="bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+                    <table class="w-full text-left">
+                        <thead class="bg-gray-50 border-b text-gray-500 uppercase text-[11px] font-bold">
+                            <tr>
+                                <th class="p-4">Sản Phẩm</th>
+                                <th class="p-4">Danh mục</th>
+                                <th class="p-4">Giá bán</th>
+                                <th class="p-4">Tồn kho</th>
+                                <th class="p-4">Loyalty Rate</th>
+                                <th class="p-4">Trạng thái</th>
+                                <th class="p-4"></th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100">
+                            <tr>
+                                <td class="p-4 flex items-center gap-3">
+                                    <img src="https://cdn.tgdd.vn/Products/Images/42/305658/iphone-15-pro-max-blue-thumb-600x600.jpg" class="w-10 h-10 object-cover rounded">
+                                    <div class="font-bold">iPhone 15 Pro Max 256GB</div>
+                                </td>
+                                <td class="p-4">Điện thoại</td>
+                                <td class="p-4 font-bold">32.990.000₫</td>
+                                <td class="p-4 font-mono">15</td>
+                                <td class="p-4"><span class="bg-blue-50 text-blue-700 px-2 rounded-full font-bold">x1.0</span></td>
+                                <td class="p-4"><span class="bg-green-100 text-green-700 px-2 py-0.5 rounded-full text-[10px] font-bold">ĐANG BÁN</span></td>
+                                <td class="p-4 text-right"><button class="text-gray-400 hover:text-blue-600"><i class="fas fa-edit"></i></button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

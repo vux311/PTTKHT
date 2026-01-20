@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Lịch sử mua hàng - TGDĐ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>.tgdd-header { background-color: #ffd400; }</style>
+</head>
+<body class="bg-gray-100 font-sans">
+    
+    <header class="tgdd-header h-[60px] sticky top-0 z-50">
+        <div class="container mx-auto max-w-6xl px-4 h-full flex items-center justify-between">
+            <a href="home.html" class="font-bold text-lg"><span class="bg-black text-[#ffd400] p-1 rounded">MWG</span> Thegioididong</a>
+             <div class="flex items-center gap-6 text-sm">
+                <a href="cart.html"><i class="fas fa-shopping-cart"></i> Giỏ hàng</a>
+                <a href="profile_dashboard.html" class="font-bold"><i class="fas fa-user"></i> Nguyễn Văn An</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container mx-auto max-w-6xl mt-6 px-4 pb-10">
+        <div class="flex gap-6">
+            
+            <aside class="w-1/4 bg-white rounded-lg shadow-sm h-fit p-4 hidden md:block">
+                <ul class="space-y-1 text-sm text-gray-600">
+                    <li><a href="profile_dashboard.html" class="block p-3 hover:bg-gray-50 rounded transition"><i class="fas fa-crown w-6"></i> Tổng quan Loyalty</a></li>
+                    <li><a href="profile_history.html" class="block p-3 bg-yellow-50 text-black font-bold rounded"><i class="fas fa-history w-6 text-[#ffd400]"></i> Lịch sử đơn hàng</a></li>
+                    <li><a href="profile_wallet.html" class="block p-3 hover:bg-gray-50 rounded transition"><i class="fas fa-wallet w-6"></i> Ví điểm & Giao dịch</a></li>
+                    <li><a href="profile_vouchers.html" class="block p-3 hover:bg-gray-50 rounded transition"><i class="fas fa-ticket-alt w-6"></i> Kho Voucher</a></li>
+                </ul>
+            </aside>
+
+            <main class="flex-1">
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                    <div class="p-4 border-b flex justify-between items-center">
+                        <h1 class="font-bold text-lg">Đơn hàng của tôi</h1>
+                        <div class="flex gap-2">
+                            <input type="text" placeholder="Tìm theo mã đơn..." class="border rounded px-3 py-1 text-sm">
+                            <select class="border rounded px-3 py-1 text-sm bg-gray-50">
+                                <option>Tất cả trạng thái</option>
+                                <option>Đang giao</option>
+                                <option>Hoàn tất</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <table class="w-full text-left text-sm">
+                        <thead class="bg-gray-50 text-gray-500 uppercase text-xs">
+                            <tr>
+                                <th class="p-4">Mã đơn</th>
+                                <th class="p-4">Sản phẩm</th>
+                                <th class="p-4">Ngày đặt</th>
+                                <th class="p-4 text-right">Tổng tiền</th>
+                                <th class="p-4 text-center">Tích điểm</th>
+                                <th class="p-4">Trạng thái</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y">
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4 font-bold text-blue-600 cursor-pointer">#DH9988</td>
+                                <td class="p-4">
+                                    <div class="font-bold">iPhone 15 Pro Max</div>
+                                    <div class="text-xs text-gray-500">Màu Titan Xanh (x1)</div>
+                                </td>
+                                <td class="p-4 text-gray-500">20/01/2026</td>
+                                <td class="p-4 text-right font-bold">31.990.000₫</td>
+                                <td class="p-4 text-center"><span class="bg-green-100 text-green-700 px-2 py-1 rounded text-xs font-bold">+319</span></td>
+                                <td class="p-4"><span class="text-green-600 font-bold text-xs"><i class="fas fa-check-circle"></i> Hoàn tất</span></td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4 font-bold text-blue-600 cursor-pointer">#DH1122</td>
+                                <td class="p-4">
+                                    <div class="font-bold">Samsung S23 Ultra</div>
+                                    <div class="text-xs text-gray-500">Màu Đen (x1)</div>
+                                </td>
+                                <td class="p-4 text-gray-500">15/12/2025</td>
+                                <td class="p-4 text-right font-bold">21.990.000₫</td>
+                                <td class="p-4 text-center"><span class="text-gray-400 text-xs">--</span></td>
+                                <td class="p-4"><span class="text-gray-500 font-bold text-xs">Đã hủy</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

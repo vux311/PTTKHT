@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Xử lý Đổi trả - POS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-[#1e1e1e] text-gray-200 h-screen font-sans p-6">
+    <div class="max-w-4xl mx-auto bg-[#2c2c2c] rounded-lg shadow-xl overflow-hidden border border-gray-700">
+        <div class="bg-black p-4 flex justify-between items-center border-b border-gray-700">
+            <h2 class="font-bold text-lg text-red-500"><i class="fas fa-undo-alt mr-2"></i> Yêu cầu Đổi trả / Bảo hành</h2>
+            <a href="pos_main.html" class="text-gray-400 hover:text-white"><i class="fas fa-times"></i></a>
+        </div>
+
+        <div class="p-6 grid grid-cols-2 gap-8">
+            <div>
+                <label class="block text-sm font-bold text-gray-400 mb-2">Tìm hóa đơn gốc</label>
+                <div class="flex gap-2 mb-4">
+                    <input type="text" placeholder="Nhập mã HĐ hoặc IMEI..." class="flex-1 bg-[#111] border border-gray-600 rounded p-2 text-white">
+                    <button class="bg-gray-600 px-4 rounded text-white font-bold">Tìm</button>
+                </div>
+
+                <div class="bg-[#111] p-4 rounded border border-gray-700">
+                    <div class="text-sm font-bold mb-2">Thông tin hóa đơn #HD-09988</div>
+                    <div class="text-xs text-gray-400 space-y-1">
+                        <p>Khách hàng: Phạm Nguyễn</p>
+                        <p>Ngày mua: 15/01/2026</p>
+                        <p>Sản phẩm: iPhone 15 Pro Max, Ốp lưng MagSafe...</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <label class="block text-sm font-bold text-gray-400 mb-2">Lý do trả hàng</label>
+                <select class="w-full bg-[#111] border border-gray-600 rounded p-2 text-white mb-4">
+                    <option>Sản phẩm lỗi kỹ thuật (Trong 30 ngày)</option>
+                    <option>Khách đổi ý (Thu phí 20%)</option>
+                </select>
+
+                <div class="bg-red-900/20 border border-red-800 p-4 rounded mb-4">
+                    <h3 class="font-bold text-red-500 text-sm mb-2"><i class="fas fa-exclamation-circle"></i> Xử lý điểm thưởng</h3>
+                    <div class="flex justify-between text-xs text-gray-300">
+                        <span>Điểm đã tích từ đơn này:</span>
+                        <span class="font-bold">+329 điểm</span>
+                    </div>
+                    <div class="flex justify-between text-xs text-red-400 mt-1">
+                        <span>Sẽ thu hồi từ ví khách:</span>
+                        <span class="font-bold">-329 điểm</span>
+                    </div>
+                </div>
+
+                <div class="flex justify-between text-lg font-bold mb-4">
+                    <span>Hoàn tiền khách:</span>
+                    <span class="text-[#ffd400]">14.980.000₫</span>
+                </div>
+
+                <button onclick="alert('Đã tạo phiếu trả hàng & Thu hồi điểm thành công!')" class="w-full bg-red-600 text-white font-bold py-3 rounded uppercase hover:bg-red-700">
+                    Xác nhận Trả hàng
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

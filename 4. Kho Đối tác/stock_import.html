@@ -1,0 +1,188 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhập kho - Hệ thống PTTKHT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans">
+    <div class="flex h-screen overflow-hidden">
+        <!-- Sidebar -->
+        <aside class="w-64 bg-black/50 backdrop-blur-md border-r border-gray-800 flex flex-col h-full shrink-0">
+            <div class="p-6 border-b border-gray-800 flex items-center gap-3">
+                <div class="w-10 h-10 bg-[#ffd400] rounded-lg flex items-center justify-center text-black font-bold text-xl">
+                    <i class="fas fa-warehouse text-lg"></i>
+                </div>
+                <div>
+                    <h1 class="font-bold text-lg tracking-tight">LOGI-TECH</h1>
+                    <p class="text-[10px] text-gray-500 uppercase tracking-[2px]">Warehouse Mgmt</p>
+                </div>
+            </div>
+            
+            <nav class="flex-1 py-4 space-y-1 overflow-y-auto custom-scrollbar">
+                <div class="px-6 pb-2 text-[10px] font-bold text-gray-600 uppercase tracking-widest">Hệ thống</div>
+                <a href="stock_dashboard.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5 transition-all group">
+                    <i class="fas fa-chart-pie w-6 group-hover:text-[#ffd400]"></i> <span>Tổng quan</span>
+                </a>
+                <a href="stock_import.html" class="flex items-center px-6 py-3 bg-[#ffd400]/10 text-[#ffd400] border-l-4 border-[#ffd400]">
+                    <i class="fas fa-dolly w-6"></i> <span>Nhập hàng</span>
+                </a>
+                <a href="stock_check.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5 transition-all group">
+                    <i class="fas fa-clipboard-check w-6 group-hover:text-[#ffd400]"></i> <span>Kiểm kê</span>
+                </a>
+                
+                <div class="px-6 pt-6 pb-2 text-[10px] font-bold text-gray-600 uppercase tracking-widest">Đối tác</div>
+                <a href="supplier_list.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5 transition-all group">
+                    <i class="fas fa-truck-loading w-6 group-hover:text-[#ffd400]"></i> <span>Nhà cung cấp</span>
+                </a>
+                <a href="supplier_add.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5 transition-all group">
+                    <i class="fas fa-plus-square w-6 group-hover:text-[#ffd400]"></i> <span>Thêm NCC mới</span>
+                </a>
+            </nav>
+
+            <div class="p-4 border-t border-gray-800 bg-black/20">
+                <div class="flex items-center gap-3 mb-4 px-2">
+                    <img src="../Image/avatar.png" class="w-10 h-10 rounded-full border-2 border-gray-700" alt="Avatar">
+                    <div class="overflow-hidden">
+                        <p class="text-sm font-medium truncate">Phạm Nguyễn</p>
+                        <p class="text-[10px] text-[#ffd400]">Quản lý kho</p>
+                    </div>
+                </div>
+                <a href="../5. Trang phụ/index.html" class="flex items-center justify-center gap-2 w-full py-2 bg-gray-800 hover:bg-gray-700 rounded-lg text-xs transition-colors">
+                    <i class="fas fa-sign-out-alt"></i> Quay lại Sitemap
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 overflow-y-auto p-4 md:p-8 bg-gray-900 border-l border-gray-800">
+            <div class="max-w-6xl mx-auto">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+                    <div>
+                        <h2 class="text-3xl font-bold text-white">Nhập hàng mới</h2>
+                        <p class="text-gray-400">Tạo phiếu nhập kho từ nhà cung cấp</p>
+                    </div>
+                    <div class="flex gap-2">
+                        <button class="px-4 py-2 bg-gray-800 hover:bg-gray-700 rounded-lg text-sm border border-gray-700 transition-colors text-white">
+                            <i class="fas fa-file-import mr-2"></i>Nhập File Excel
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Form Nhập -->
+                    <div class="lg:col-span-2 space-y-6">
+                        <div class="bg-gray-800/50 border border-gray-700 rounded-2xl p-6">
+                            <h3 class="text-lg font-bold mb-6 flex items-center gap-2 text-white">
+                                <i class="fas fa-info-circle text-[#ffd400]"></i> Thông tin chung
+                            </h3>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-400 uppercase mb-2">Nhà cung cấp</label>
+                                    <select class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 outline-none focus:border-[#ffd400] transition-colors text-white">
+                                        <option>Apple Vietnam Distribution</option>
+                                        <option>Samsung Vina Co., Ltd</option>
+                                        <option>Phụ kiện Hoco Official</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-400 uppercase mb-2">Kho nhập</label>
+                                    <select class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 outline-none focus:border-[#ffd400] transition-colors text-white">
+                                        <option>Kho tổng (TP.HCM)</option>
+                                        <option>Kho trung chuyển (Hà Nội)</option>
+                                    </select>
+                                </div>
+                                <div class="md:col-span-2">
+                                    <label class="block text-xs font-semibold text-gray-400 uppercase mb-2 text-gray-400">Ghi chú</label>
+                                    <textarea rows="3" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 outline-none focus:border-[#ffd400] transition-colors placeholder-gray-600 text-white" placeholder="Nhập ghi chú đơn hàng..."></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Danh mục sản phẩm -->
+                        <div class="bg-gray-800/50 border border-gray-700 rounded-2xl p-6">
+                            <div class="flex justify-between items-center mb-6">
+                                <h3 class="text-lg font-bold flex items-center gap-2 text-white">
+                                    <i class="fas fa-list text-[#ffd400]"></i> Danh sách sản phẩm
+                                </h3>
+                                <button class="px-3 py-1 bg-[#ffd400] text-black rounded text-xs font-bold hover:bg-[#ffeb3b]">
+                                    <i class="fas fa-plus mr-1"></i>Thêm dòng
+                                </button>
+                            </div>
+                            
+                            <table class="w-full text-left">
+                                <thead class="text-xs text-gray-500 uppercase">
+                                    <tr>
+                                        <th class="pb-3 pr-4">Sản phẩm</th>
+                                        <th class="pb-3 pr-4 w-28 text-center">Số lượng</th>
+                                        <th class="pb-3 pr-4 w-40">Đơn giá nhập</th>
+                                        <th class="pb-3 text-right">Thành tiền</th>
+                                        <th class="pb-3 w-10"></th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-gray-700">
+                                    <tr class="text-gray-300">
+                                        <td class="py-4 pr-4">
+                                            <div class="font-medium text-sm text-white">iPhone 15 Pro Max 256GB Gold</div>
+                                            <div class="text-[10px] text-gray-500 mt-0.5">Mã: IP15-PM-256G</div>
+                                        </td>
+                                        <td class="py-4 pr-4">
+                                            <input type="number" value="10" class="w-full bg-gray-900 border border-gray-700 rounded px-2 py-1.5 text-center text-sm text-white">
+                                        </td>
+                                        <td class="py-4 pr-4">
+                                            <input type="text" value="30.500.000" class="w-full bg-gray-900 border border-gray-700 rounded px-2 py-1.5 text-sm text-white">
+                                        </td>
+                                        <td class="py-4 text-right font-bold text-sm text-[#ffd400]">305.000.000 đ</td>
+                                        <td class="py-4 text-right">
+                                            <button class="text-gray-500 hover:text-red-500"><i class="fas fa-trash-alt"></i></button>
+                                        </td>
+                                    </tr>
+                                    <tr class="text-gray-300">
+                                        <td class="py-4 pr-4">
+                                            <div class="font-medium text-sm text-white">Ốp lưng MagSafe Clear</div>
+                                            <div class="text-[10px] text-gray-500 mt-0.5">Mã: ACC-AP02</div>
+                                        </td>
+                                        <td class="py-4 pr-4">
+                                            <input type="number" value="50" class="w-full bg-gray-900 border border-gray-700 rounded px-2 py-1.5 text-center text-sm text-white">
+                                        </td>
+                                        <td class="py-4 pr-4">
+                                            <input type="text" value="850.000" class="w-full bg-gray-900 border border-gray-700 rounded px-2 py-1.5 text-sm text-white">
+                                        </td>
+                                        <td class="py-4 text-right font-bold text-sm text-[#ffd400]">42.500.000 đ</td>
+                                        <td class="py-4 text-right">
+                                            <button class="text-gray-500 hover:text-red-500"><i class="fas fa-trash-alt"></i></button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Tổng đơn -->
+                    <div class="space-y-6">
+                        <div class="bg-[#ffd400] text-black rounded-2xl p-6 shadow-xl shadow-[#ffd400]/5">
+                            <h3 class="text-xs font-bold uppercase mb-4 opacity-60">Tổng giá trị nhập</h3>
+                            <div class="text-3xl font-black mb-1">347.500.000 đ</div>
+                            <p class="text-[10px] font-bold opacity-60">BA TRĂM BỐN MƯƠI BẢY TRIỆU NĂM TRĂM NGÀN ĐỒNG CHẴN</p>
+                        </div>
+
+                        <div class="bg-gray-800/50 border border-gray-700 rounded-2xl p-6 space-y-4">
+                            <button class="w-full py-3 bg-[#ffd400] text-black font-bold rounded-xl hover:shadow-lg hover:shadow-[#ffd400]/20 transition-all flex items-center justify-center gap-2">
+                                <i class="fas fa-save"></i> Hoàn tất & Lưu kho
+                            </button>
+                            <button class="w-full py-3 bg-white/5 hover:bg-white/10 text-white font-bold rounded-xl border border-gray-700 transition-all">
+                                <i class="fas fa-print mr-2"></i>In phiếu nhập
+                            </button>
+                            <div class="pt-2">
+                                <p class="text-[10px] text-gray-500 text-center">Mã phiếu tự động: <span class="text-gray-300 uppercase">NK-20260120-001</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

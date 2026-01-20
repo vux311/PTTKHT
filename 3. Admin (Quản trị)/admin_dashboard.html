@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Admin - TGDĐ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 font-sans">
+    <div class="flex h-screen overflow-hidden">
+        <aside class="w-64 bg-[#202124] text-white flex flex-col shrink-0">
+            <div class="h-16 flex items-center justify-center font-bold text-[#ffd400] text-xl border-b border-gray-700">
+                MWG ADMIN
+            </div>
+            <nav class="flex-1 py-4 space-y-1 overflow-y-auto">
+                <a href="admin_dashboard.html" class="flex items-center px-6 py-3 bg-[#ffd400]/10 text-[#ffd400] border-l-4 border-[#ffd400]">
+                    <i class="fas fa-chart-pie w-6"></i> Dashboard
+                </a>
+                
+                <div class="text-xs font-bold text-gray-500 uppercase px-6 pt-4 pb-2">Quản lý</div>
+                <a href="admin_users.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-users w-6"></i> Khách hàng
+                </a>
+                <a href="admin_orders.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-shopping-cart w-6"></i> Đơn hàng
+                </a>
+                <a href="admin_products.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-mobile-alt w-6"></i> Sản phẩm
+                </a>
+                <a href="admin_vouchers.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-ticket-alt w-6"></i> Voucher
+                </a>
+
+                <div class="text-xs font-bold text-gray-500 uppercase px-6 pt-4 pb-2">Cấu hình Loyalty</div>
+                <a href="admin_config_rate.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-percentage w-6"></i> Tỷ lệ tích điểm
+                </a>
+                <a href="admin_config_tier.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-crown w-6"></i> Hạng thành viên
+                </a>
+
+                <div class="text-xs font-bold text-gray-500 uppercase px-6 pt-4 pb-2">Báo cáo</div>
+                <a href="admin_report_loyalty.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-chart-line w-6"></i> Hiệu quả Loyalty
+                </a>
+                <a href="admin_report_revenue.html" class="flex items-center px-6 py-3 text-gray-400 hover:text-white hover:bg-white/5">
+                    <i class="fas fa-coins w-6"></i> Doanh thu
+                </a>
+            </nav>
+            <div class="p-4 border-t border-gray-700 bg-black/20 text-center">
+                <a href="../5. Trang phụ/index.html" class="text-xs text-gray-500 hover:text-[#ffd400]">
+                    <i class="fas fa-arrow-left mr-1"></i> Sitemap
+                </a>
+            </div>
+        </aside>
+
+        <main class="flex-1 overflow-y-auto p-8 bg-gray-50">
+            <header class="flex justify-between items-center mb-8">
+                <h1 class="text-2xl font-bold text-gray-800">Tổng quan Hệ thống</h1>
+                <div class="flex items-center gap-2">
+                    <span class="text-sm text-gray-500">Hôm nay: 20/01/2026</span>
+                    <button class="bg-white border rounded px-3 py-1 text-sm font-bold shadow-sm"><i class="fas fa-download mr-1"></i> Xuất báo cáo</button>
+                </div>
+            </header>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-blue-500">
+                    <div class="text-gray-400 text-xs uppercase font-bold">Doanh thu ngày</div>
+                    <div class="text-2xl font-bold text-gray-800 mt-1">12.5 Tỷ</div>
+                    <div class="text-xs text-green-500 mt-2"><i class="fas fa-arrow-up"></i> 15% so với hôm qua</div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-green-500">
+                    <div class="text-gray-400 text-xs uppercase font-bold">Điểm đã cấp (Earn)</div>
+                    <div class="text-2xl font-bold text-gray-800 mt-1">1.2 Triệu</div>
+                    <div class="text-xs text-gray-500 mt-2">Từ 350 đơn hàng</div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-red-500">
+                    <div class="text-gray-400 text-xs uppercase font-bold">Điểm đã tiêu (Redeem)</div>
+                    <div class="text-2xl font-bold text-gray-800 mt-1">850 Nghìn</div>
+                    <div class="text-xs text-red-500 mt-2">Khách dùng nhiều</div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-yellow-500">
+                    <div class="text-gray-400 text-xs uppercase font-bold">Thành viên mới</div>
+                    <div class="text-2xl font-bold text-gray-800 mt-1">128</div>
+                    <div class="text-xs text-yellow-600 mt-2">5 Gold, 1 Diamond</div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-sm border border-gray-200">
+                <div class="p-4 border-b border-gray-200 flex justify-between items-center">
+                    <h3 class="font-bold text-gray-700">Giao dịch Loyalty gần đây</h3>
+                    <a href="admin_orders.html" class="text-blue-600 text-sm hover:underline">Xem tất cả</a>
+                </div>
+                <table class="w-full text-left text-sm">
+                    <thead class="bg-gray-50 text-gray-500 uppercase text-xs">
+                        <tr>
+                            <th class="p-4">Mã ĐH</th>
+                            <th class="p-4">Khách hàng</th>
+                            <th class="p-4">Loại GD</th>
+                            <th class="p-4 text-right">Số điểm</th>
+                            <th class="p-4">Trạng thái</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                        <tr>
+                            <td class="p-4 font-mono text-gray-500">#DH-9988</td>
+                            <td class="p-4 font-bold">Phạm Nguyễn</td>
+                            <td class="p-4"><span class="bg-green-100 text-green-700 px-2 py-1 rounded text-xs font-bold">Tích điểm</span></td>
+                            <td class="p-4 text-right font-bold text-green-600">+329</td>
+                            <td class="p-4 text-gray-500">Hoàn tất</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-mono text-gray-500">#DH-9988</td>
+                            <td class="p-4 font-bold">Phạm Nguyễn</td>
+                            <td class="p-4"><span class="bg-red-100 text-red-700 px-2 py-1 rounded text-xs font-bold">Dùng điểm</span></td>
+                            <td class="p-4 text-right font-bold text-red-600">-18,000</td>
+                            <td class="p-4 text-gray-500">Hoàn tất</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-mono text-gray-500">#POS-001</td>
+                            <td class="p-4 font-bold">Võ Anh Duy</td>
+                            <td class="p-4"><span class="bg-red-100 text-red-700 px-2 py-1 rounded text-xs font-bold">Tiêu điểm</span></td>
+                            <td class="p-4 text-right font-bold text-red-600">-2,000</td>
+                            <td class="p-4 text-gray-500">Hoàn tất</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

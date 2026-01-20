@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>In Hóa Đơn - TGDĐ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap');
+        
+        body { 
+            background: #555; 
+            display: flex; 
+            justify-content: center; 
+            padding: 40px; 
+            min-height: 100vh;
+        }
+        
+        /* Mô phỏng khổ giấy in nhiệt 80mm */
+        .invoice-paper { 
+            background: white; 
+            width: 380px; 
+            padding: 20px; 
+            font-family: 'Courier Prime', 'Courier New', monospace; 
+            font-size: 13px;
+            color: #000;
+            line-height: 1.4;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            position: relative;
+        }
+
+        /* Hiệu ứng xé giấy ở dưới (trang trí cho đẹp) */
+        .invoice-paper::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -10px;
+            width: 100%;
+            height: 10px;
+            background: radial-gradient(circle, transparent 70%, white 75%) 0 0,
+                        radial-gradient(circle, transparent 70%, white 75%) 10px 10px;
+            background-size: 20px 20px;
+            background-position: 0 -10px; 
+        }
+
+        .dashed-line { 
+            border-bottom: 1px dashed #000; 
+            margin: 12px 0; 
+        }
+        
+        .bold { font-weight: 700; }
+        .center { text-align: center; }
+        .right { text-align: right; }
+        .flex-between { display: flex; justify-content: space-between; }
+        
+        /* Ẩn nút in khi in thật */
+        @media print {
+            body { background: none; padding: 0; }
+            .invoice-paper { box-shadow: none; width: 100%; }
+            .no-print { display: none !important; }
+            .invoice-paper::after { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="invoice-paper">
+        <div class="center">
+            <div class="bold" style="font-size: 16px;">CTY CP THE GIOI DI DONG</div>
+            <div>CH 128 Tran Quang Khai, Q.1, TP.HCM</div>
+            <div>MST: 0303217354</div>
+            <div>Hotline: 1800 1060</div>
+            <div>Website: www.thegioididong.com</div>
+        </div>
+        
+        <div class="dashed-line"></div>
+        
+        <div class="center bold" style="font-size: 15px; margin: 10px 0;">HOA DON THANH TOAN</div>
+        
+        <div>So HD: <span class="bold">HD-20260120-09988</span></div>
+        <div>Ngay: 20/01/2026 18:36:36</div>
+        <div>Nhan vien: Ha Ngoc Thien Kim (NV002)</div>
+        <div>Khach hang: Pham Nguyen</div>
+        <div>SDT: 0363.***.***</div>
+        
+        <div class="dashed-line"></div>
+        
+        <table style="width: 100%;" cellpadding="0" cellspacing="0">
+            <tr>
+                <td colspan="2" class="bold">1. iPhone 15 Pro Max 256GB</td>
+            </tr>
+            <tr>
+                <td style="padding-left: 10px; font-size: 11px;">IMEI: 356988012345678</td>
+            </tr>
+            <tr>
+                <td style="padding-left: 10px;">1 x 31.990.000</td>
+                <td class="right">31.990.000</td>
+            </tr>
+            
+            <tr><td colspan="2" style="height: 8px;"></td></tr> <tr>
+                <td colspan="2" class="bold">2. Op lung MagSafe Clear</td>
+            </tr>
+            <tr>
+                <td style="padding-left: 10px;">1 x 990.000</td>
+                <td class="right">990.000</td>
+            </tr>
+        </table>
+        
+        <div class="dashed-line"></div>
+        
+        <div class="flex-between">
+            <span>Tong tien hang:</span>
+            <span>32.980.000</span>
+        </div>
+        <div class="flex-between">
+            <span>Chiet khau KM:</span>
+            <span>- 0</span>
+        </div>
+        <div class="flex-between bold" style="margin-top: 5px;">
+            <span>THANH TIEN:</span>
+            <span>32.980.000</span>
+        </div>
+        
+        <div class="dashed-line"></div>
+        <div class="flex-between bold">
+            <span>DUNG DIEM TICH LUY:</span>
+            <span>- 18.000.000</span>
+        </div>
+        <div style="font-size: 11px; font-style: italic;">(Quy doi: 2.000 diem)</div>
+        
+        <div class="dashed-line"></div>
+        
+        <div class="flex-between bold" style="font-size: 16px;">
+            <span>KHACH PHAI TRA:</span>
+            <span>14.980.000</span>
+        </div>
+        
+        <div class="flex-between" style="margin-top: 10px;">
+            <span>Tien mat:</span>
+            <span>15.000.000</span>
+        </div>
+        <div class="flex-between">
+            <span>Tien thua:</span>
+            <span>20.000</span>
+        </div>
+        
+        <div class="dashed-line"></div>
+        <div class="center bold" style="margin-bottom: 5px;">THONG TIN THANH VIEN</div>
+        <div class="flex-between">
+            <span>Hang the:</span>
+            <span class="bold">GOLD (Vang)</span>
+        </div>
+        <div class="flex-between">
+            <span>Diem tich luy ky nay:</span>
+            <span class="bold">+ 329 diem</span>
+        </div>
+         <div class="flex-between">
+            <span>Tong diem hien tai:</span>
+            <span class="bold">23,329 diem</span>
+        </div>
+        
+        <div class="dashed-line"></div>
+        
+        <div class="center" style="font-size: 12px;">
+            <p>Cam on Quy khach & Hen gap lai!</p>
+            <p>Vui long kiem tra ky san pham truoc khi ra ve.</p>
+            <p>Pass Wifi: thegioididong</p>
+        </div>
+        
+        <div class="center" style="margin-top: 15px;">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=HD-20260120-09988" style="width: 80px; margin: 0 auto;">
+            <div style="font-size: 10px; margin-top: 5px;">Quet de tra cuu Bao hanh dien tu</div>
+        </div>
+
+        <button onclick="window.print()" class="no-print w-full mt-6 bg-[#ffd400] text-black font-bold py-3 rounded uppercase hover:bg-yellow-500 shadow-lg cursor-pointer flex items-center justify-center gap-2">
+            <i class="fas fa-print"></i> In Hóa Đơn
+        </button>
+        <div class="no-print text-center mt-2 text-white text-xs cursor-pointer hover:underline" onclick="history.back()">
+            < Quay lại POS
+        </div>
+    </div>
+</body>
+</html>
