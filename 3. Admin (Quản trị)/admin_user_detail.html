@@ -2,9 +2,11 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Chi ti?t H?i vi�n - MWG Admin</title>
+    <title>Chi tiết Hội viên - MWG Admin</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>/* small fix for table overflow */ .table-wrap{overflow:auto}</style>
 </head>
 <body class="bg-gray-100 font-sans">
     <div class="flex h-screen overflow-hidden">
@@ -57,46 +59,46 @@
         <main class="flex-1 p-6 overflow-y-auto">
             <div class="flex items-center gap-4 mb-6">
                 <a href="admin_users.html" class="bg-white p-2 rounded shadow-sm hover:bg-gray-50"><i class="fas fa-arrow-left"></i></a>
-                <h1 class="text-xl font-bold text-gray-800">Th�ng tin chi ti?t H?i vi�n</h1>
+                <h1 class="text-xl font-bold text-gray-800">Thông tin chi tiết Hội viên</h1>
             </div>
 
             <div class="grid grid-cols-3 gap-6">
                 <div class="col-span-1 space-y-6">
                     <div class="bg-white p-6 rounded shadow-sm text-center">
                         <img src="../Image/avatar.png" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-yellow-400 object-cover">
-                        <h2 class="text-xl font-bold">Ph?m Nguy?n</h2>
+                        <h2 class="text-xl font-bold">Phạm Nguyên</h2>
                         <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-xs font-bold uppercase border border-yellow-200">
                             <i class="fas fa-crown mr-1"></i> Gold Member
                         </span>
                         <div class="mt-4 pt-4 border-t text-left space-y-2 text-sm">
                             <div class="flex justify-between">
-                                <span class="text-gray-500">M� KH:</span>
+                                <span class="text-gray-500">Mã KH:</span>
                                 <span class="font-mono font-bold">USR-002</span>
                             </div>
                             <div class="flex justify-between">
-                                <span class="text-gray-500">S? di?n tho?i:</span>
+                                <span class="text-gray-500">Số điện thoại:</span>
                                 <span class="font-bold">0363.123.456</span>
                             </div>
                             <div class="flex justify-between">
-                                <span class="text-gray-500">Ng�y tham gia:</span>
+                                <span class="text-gray-500">Ngày tham gia:</span>
                                 <span class="font-bold">15/01/2024</span>
                             </div>
                         </div>
                     </div>
 
                     <div class="bg-white p-6 rounded shadow-sm">
-                        <h3 class="font-bold text-gray-800 mb-4 border-b pb-2">Th?ng k� Loyalty</h3>
+                        <h3 class="font-bold text-gray-800 mb-4 border-b pb-2">Thống kê Loyalty</h3>
                         <div class="space-y-4">
                             <div>
-                                <div class="text-xs text-gray-500 mb-1">�i?m hi?n c�</div>
+                                <div class="text-xs text-gray-500 mb-1">Điểm hiện có</div>
                                 <div class="text-2xl font-bold text-green-600">23,329</div>
                             </div>
                             <div>
-                                <div class="text-xs text-gray-500 mb-1">T?ng di?m d� t�ch luy</div>
+                                <div class="text-xs text-gray-500 mb-1">Tổng điểm đã tích lũy</div>
                                 <div class="text-xl font-bold">41,329</div>
                             </div>
                             <div>
-                                <div class="text-xs text-gray-500 mb-1">T?ng ti?n d� chi ti�u</div>
+                                <div class="text-xs text-gray-500 mb-1">Tổng tiền đã chi tiêu</div>
                                 <div class="text-xl font-bold text-blue-600">48.900.000</div>
                             </div>
                         </div>
@@ -106,24 +108,25 @@
                 <div class="col-span-2 space-y-6">
                     <div class="bg-white rounded shadow-sm overflow-hidden">
                         <div class="p-4 bg-gray-50 border-b flex justify-between items-center">
-                            <h3 class="font-bold text-gray-800">L?ch s? t�ch/d�ng di?m (G?n d�y)</h3>
-                            <button class="text-sm text-blue-600 hover:underline">Xem t?t c?</button>
+                            <h3 class="font-bold text-gray-800">Lịch sử tích/dùng điểm (Gần đây)</h3>
+                            <button class="text-sm text-blue-600 hover:underline">Xem tất cả</button>
                         </div>
+                        <div class="table-wrap">
                         <table class="w-full text-left text-sm">
                             <thead class="bg-gray-50 text-gray-500 uppercase text-xs">
                                 <tr>
-                                    <th class="p-4">Ng�y</th>
-                                    <th class="p-4">N?i dung</th>
-                                    <th class="p-4 text-right">Gi� tr?</th>
-                                    <th class="p-4 text-right">Bi?n d?ng</th>
+                                    <th class="p-4">Ngày</th>
+                                    <th class="p-4">Nội dung</th>
+                                    <th class="p-4 text-right">Giá trị</th>
+                                    <th class="p-4 text-right">Biến động</th>
                                 </tr>
                             </thead>
                             <tbody class="divide-y">
                                 <tr>
                                     <td class="p-4 text-gray-500">20/01/2026</td>
                                     <td class="p-4">
-                                        <div class="font-bold">Mua h�ng #HD-09988</div>
-                                        <div class="text-xs text-gray-400">D�ng di?m quy d?i thanh to�n</div>
+                                        <div class="font-bold">Mua hàng #HD-09988</div>
+                                        <div class="text-xs text-gray-400">Dùng điểm quy đổi thanh toán</div>
                                     </td>
                                     <td class="p-4 text-right">32.980.000</td>
                                     <td class="p-4 text-right text-red-500 font-bold">- 18,000</td>
@@ -131,14 +134,15 @@
                                 <tr>
                                     <td class="p-4 text-gray-500">20/01/2026</td>
                                     <td class="p-4">
-                                        <div class="font-bold">T�ch di?m don #HD-09988</div>
-                                        <div class="text-xs text-gray-400">1% gi� tr? thanh to�n m?t</div>
+                                        <div class="font-bold">Tích điểm đơn #HD-09988</div>
+                                        <div class="text-xs text-gray-400">1% giá trị thanh toán</div>
                                     </td>
                                     <td class="p-4 text-right">14.980.000</td>
                                     <td class="p-4 text-right text-green-600 font-bold">+ 329</td>
                                 </tr>
                             </tbody>
                         </table>
+                        </div>
                     </div>
                 </div>
             </div>
